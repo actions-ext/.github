@@ -28,6 +28,8 @@ Helper actions for Python projects
 | [run-cibuildwheel](https://github.com/actions-ext/python/tree/main/run-cibuildwheel)                 | `actions-ext/python/run-cibuildwheel`         | Run [`cibuildwheel`](https://cibuildwheel.readthedocs.io/en/stable/)               |
 | [upload-dist](https://github.com/actions-ext/python/tree/main/upload-dist)                           | `actions-ext/python/upload-dist`              | Upload a python sdist or wheel                                                     |
 | [download-dist](https://github.com/actions-ext/python/tree/main/download-dist)                       | `actions-ext/python/download-dist`            | Download and install a python sdist or wheel                                       |
+| [test-wheel](https://github.com/actions-ext/python/tree/main/test-wheel)                             | `actions-ext/python/test-wheel`               | Install a wheel in a fresh venv and verify module import                           |
+| [test-sdist](https://github.com/actions-ext/python/tree/main/test-sdist)                             | `actions-ext/python/test-sdist`               | Install an sdist in a fresh venv and verify module import                          |
 
 ### cpp
 
