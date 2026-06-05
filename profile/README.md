@@ -10,11 +10,17 @@ This organization contains helper composite actions for use in GitHub Actions wo
 
 General purpose actions
 
-| Name                                                                                          | Action Reference                         | Description                                                                                      |
-| :-------------------------------------------------------------------------------------------- | :--------------------------------------- | :----------------------------------------------------------------------------------------------- |
-| [initialize-variables](https://github.com/actions-ext/general/tree/main/initialize-variables) | actions-ext/general/initialize-variables | Inspect commits, PR titles, and args for "full builds"                                           |
-| [yardang](https://github.com/actions-ext/yardang)                                             | actions-ext/yardang                      | Setup [yardang](https://github.com/python-project-templates/yardang) for building documentation  |
-| [copier-update](https://github.com/actions-ext/copier-update)                                 | actions-ext/copier-update                | Action to update [copier](https://copier.readthedocs.io/en/stable/)-templated repo from upstream |
+| Name                                                                                          | Action Reference                         | Description                                                                                     |
+| :-------------------------------------------------------------------------------------------- | :--------------------------------------- | :---------------------------------------------------------------------------------------------- |
+| [initialize-variables](https://github.com/actions-ext/general/tree/main/initialize-variables) | actions-ext/general/initialize-variables | Inspect commits, PR titles, and args for "full builds"                                          |
+| [yardang](https://github.com/actions-ext/yardang)                                             | actions-ext/yardang                      | Setup [yardang](https://github.com/python-project-templates/yardang) for building documentation |
+
+### copier
+
+| Name                                                          | Action Reference          | Description                                                                                      |
+| :------------------------------------------------------------ | :------------------------ | :----------------------------------------------------------------------------------------------- |
+| [copier](https://github.com/actions-ext/copier)               | actions-ext/copier/update | Action to update [copier](https://copier.readthedocs.io/en/stable/)-templated repo from upstream |
+| [copier-update](https://github.com/actions-ext/copier-update) | actions-ext/copier-update | Legacy variant of the above                                                                      |
 
 ### python
 
