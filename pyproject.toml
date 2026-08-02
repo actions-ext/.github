@@ -19,7 +19,6 @@ Homepage = "https://actions.python-templates.dev/"
 [tool.yardang]
 title = "Extension Actions"
 root = "index.md"
-cname = "actions.python-templates.dev"
 exclude-patterns = ["profile/README.md"]
 pages = []
 use-autoapi = false
